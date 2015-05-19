@@ -33,7 +33,7 @@ Dans un premier temps vous devez installer Java Development Kit et ajouter ensui
 
 Ensuite il vous faut installer le SDK Android et ajouter les dossiers tools et platform-tools dans le PATH. Si vous êtes sur mac vous pouvez le faire en éditant ~/.bash_profile et en ajoutant la ligne
 
-export PATH=${PATH}:/DOSSIER/adt-bundle/sdk/platform-tools:/DOSSIER/adt-bundle/sdk/tools
+`export PATH=${PATH}:/DOSSIER/adt-bundle/sdk/platform-tools:/DOSSIER/adt-bundle/sdk/tools`
 
 Enfin, vous devez installer Apache Ant et l'ajouter au PATH de votre système.
 
@@ -42,18 +42,18 @@ Pour tester que tout fonctionne bien tenter de taper les commandes java, ant et 
 Créer et compiler sa première application
 Maintenant que tout est installé, on est prêt pour créer notre première application (ça se passe en ligne de commande).
 
-cordova create DOSSIER fr.domaine.app "Le nom de mon application"
+`cordova create DOSSIER fr.domaine.app "Le nom de mon application"`
 
 Cette commande va créer votre nouveau dossier avec un sous dossier www contenant vos fichiers HTML, CSS et Javascript. Ce sont ces fichiers que vous pourrez modifier pour créer votre application. Ensuite il faut ajouter une plateforme (depuis le dossier qui vient d'être créée)
 
-cordova platforms add ios cordova platforms add android
+`cordova platforms add ios cordova platforms add android`
 
 Maintenant on peut compiler notre application, cette commande doit être relancée à chaque fois que vous modifiez un fichier HTML.
 
-cordova build // Ou cordova build ios cordova build android
+`cordova build` // Ou cordova build ios cordova build android
 
 Enfin si lus souhaitez tester votre application
 
-cordova run android cordova run iOS cordova emulate android
+`cordova run android cordova run iOS cordova emulate android`
 
 Attention, si vous souhaitez tester depuis l'émulateur android il vous faudra dans un premier tant lancer l'émulateur manuellement. Pour cela vous pouvez taper la commande android et créer un nouvel AVD (Android Virtual Device) et lancer l'émulateur depuis cette interface.
